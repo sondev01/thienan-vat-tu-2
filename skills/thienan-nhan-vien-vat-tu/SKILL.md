@@ -18,14 +18,15 @@ Trước khi đề xuất mua, xét theo thứ tự: tồn tại công trình, h
 ## Kế hoạch đặt hàng
 
 ```bash
-python scripts/ke_hoach_vat_tu.py --khoi-luong kl.csv --dinh-muc dm.csv --kho kho.csv -o vat_tu.xlsx
+python scripts/ke_hoach_vat_tu.py --khoi-luong kl.csv --dinh-muc dm.csv --kho kho.csv --ngay 2027-01-04 --nghi nghi.txt -o vat_tu.xlsx
 ```
 
 | Tệp | Cột |
 |---|---|
 | kl.csv | `ma_cv, khoi_luong, ngay_can` |
 | dm.csv | `ma_cv, ma_vt, ten_vt, dvt, dinh_muc, hao_hut` |
-| kho.csv | `ma_vt, ton, ngay_giao, dat_toi_thieu` |
+| kho.csv | `ma_vt, ton, ngay_giao, dat_toi_thieu, boi_so`. `dat_toi_thieu` là mức đặt ít nhất, `boi_so` là quy cách bán nguyên cuộn, bao, xe |
+| nghi.txt (tùy chọn) | Mỗi dòng một ngày hoặc khoảng `2027-02-04..2027-02-12` |
 
 - `khoi_luong` là phần **còn phải làm**, không phải tổng ban đầu.
 - Định mức lấy từ thiết kế, công ty hoặc hợp đồng; không dùng số nhớ được. Đã gồm hao hụt thì để `hao_hut = 0`.

@@ -30,7 +30,7 @@ Lệch lớn thì xét lần lượt: sai số liệu, phần đã lắp chưa t
 | Đơn hàng | Vật tư | SL đặt | SL phiếu giao | SL nhập kho | SL hóa đơn | Đơn giá đặt | Đơn giá hóa đơn | Lệch | Cần làm |
 |---|---|---|---|---|---|---|---|---|---|
 
-Chỉ đề nghị thanh toán theo số **nhỏ nhất** giữa số nhập kho và số hóa đơn, đơn giá theo đơn hàng, đến khi làm rõ. Dấu hiệu cần kiểm tra thêm: số nhập luôn tròn và bằng đúng phiếu giao, phiếu cân trùng số hoặc trùng giờ, một xe giao nhiều chuyến sát nhau, phiếu nhập ngoài giờ, một nhà cung cấp hay lệch cùng một chiều.
+Hợp đồng có dung sai cân hoặc nhận theo barem thì xét theo hợp đồng trước: chênh trong dung sai thì trả theo số hợp đồng quy định, phiếu nhập vẫn ghi số thực. Vượt dung sai hoặc hợp đồng không nói thì chỉ đề nghị thanh toán theo số **nhỏ nhất** giữa số nhập kho và số hóa đơn, đơn giá theo đơn hàng, đến khi làm rõ. Dấu hiệu cần kiểm tra thêm: số nhập luôn tròn và bằng đúng phiếu giao, phiếu cân trùng số hoặc trùng giờ, một xe giao nhiều chuyến sát nhau, phiếu nhập ngoài giờ, một nhà cung cấp hay lệch cùng một chiều.
 
 ## Kiểm đột xuất
 

@@ -8,6 +8,7 @@ dieu_dong.csv: ma_tb, cong_trinh, tu_ngay, den_ngay   (tính cả hai ngày đ�
 """
 import argparse
 import datetime as dt
+import re
 
 from openpyxl import Workbook
 
@@ -33,7 +34,7 @@ def main():
     p.add_argument("thiet_bi")
     p.add_argument("--dieu-dong")
     p.add_argument("--truoc", type=int, default=30)
-    p.add_argument("--hom-nay", default=dt.date.today().isoformat())
+    p.add_argument("--hom-nay", "--ngay", default=dt.date.today().isoformat())
     p.add_argument("-o", "--ra", default="thiet_bi.xlsx")
     a = p.parse_args()
     nay, tb, lich, cb = ngay(a.hom_nay, "--hom-nay"), {}, {}, []
@@ -83,6 +84,9 @@ def main():
             cb.append(f"{nhan}: quá hạn bảo dưỡng từ {h2:%d/%m/%Y}")
         if o and not ng:
             cb.append(f"{nhan}: đang ở {o} nhưng chưa ghi người vận hành")
+        ct = {c for _, _, c in lich.get(m, [])}
+        if len(ct) > 1 and re.search(r"cau_thap|van_thang", chuan_hoa(ten)):
+            cb.append(f"{nhan}: tháo lắp sang công trình khác thì phải kiểm định lại sau khi lắp, dù giấy cũ còn hạn")
         for x, y in trung_lich(lich.get(m, [])):
             cb.append(f"{nhan}: trùng lịch {x[2]} và {y[2]} từ {y[0]:%d/%m/%Y} đến {min(x[1], y[1]):%d/%m/%Y}")
         for tu, den, c in lich.get(m, []):

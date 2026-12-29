@@ -65,6 +65,12 @@ class Kho(unittest.TestCase):
         self.assertIn("Bỏ qua 1 dòng", self.lam("2027-01-02,nhap,A,a,kg,5,P1,,\n2027-02-02,nhap,A,a,kg,5,P2,,\n").stdout)
 
 
+class HoiQuy(unittest.TestCase):
+    def test_dat_toi_thieu(self):
+        d = nap("skills/thienan-nhan-vien-vat-tu/scripts/ke_hoach_vat_tu.py").luong_dat
+        self.assertEqual([d(251, 200, 0), d(150, 200, 0), d(251, 200, 50), d(0, 200, 50)], [251, 200, 300, 0])
+
+
 class ThietBi(unittest.TestCase):
     def test_trung_lich(self):
         m, d = nap(f"{TB}/scripts/theo_doi_thiet_bi.py"), lambda x: dt.date(2027, 1, x)

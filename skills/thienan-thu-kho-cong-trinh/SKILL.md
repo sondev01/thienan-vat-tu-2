@@ -19,7 +19,7 @@ Theo thứ tự, xong bước trước mới sang bước sau:
 2. Cân, đếm hoặc đo. Ghi **số thực nhận**, không chép số trên phiếu giao.
 3. Xem tình trạng, hạn dùng, chứng chỉ, nhãn lô. Chụp ảnh.
 4. Thiếu, hỏng hoặc sai quy cách: ghi ngay lên phiếu giao, tài xế cùng ký, báo người mua hàng. Không ký nhận đủ rồi xử lý sau. Tài xế không chịu ký: chụp phiếu cân, lập biên bản có người chứng kiến, gọi nhà cung cấp trước khi xe đi. Dung sai cân theo hợp đồng; chưa có thì hỏi.
-5. Vật liệu phải thí nghiệm: để riêng, gắn nhãn "CHỜ KẾT QUẢ", chưa xuất dùng. Vật liệu phải nghiệm thu trước khi sử dụng (xem `references/phap-ly.md`).
+5. Vật liệu phải thí nghiệm: để riêng, gắn nhãn "CHỜ KẾT QUẢ", chưa xuất dùng. Lấy mẫu thí nghiệm từ lô đang chờ là được: có giám sát chứng kiến, biên bản ghi lô và số lượng, phiếu xuất ghi mục đích thí nghiệm; phần còn lại vẫn giữ nhãn. Vật liệu phải nghiệm thu trước khi sử dụng (xem `references/phap-ly.md`).
 
 ## Xuất kho
 

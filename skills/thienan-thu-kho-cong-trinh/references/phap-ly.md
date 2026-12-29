@@ -2,6 +2,8 @@
 
 Rà soát: 29/12/2026. Nội dung đối chiếu qua các trang đăng lại và tóm tắt văn bản (liệt kê cuối tệp), **chưa đối chiếu với bản PDF ký số**. Trước khi đưa số điều, con số vào hợp đồng, hồ sơ trình duyệt hoặc văn bản gửi đối tác, mở bản gốc để kiểm tra lại. Nếu hôm nay đã cách ngày rà soát trên 3 tháng, tra xem văn bản có bị sửa đổi không.
 
+**Dấu (*)**: ghi theo hiểu biết chung, chưa tra lại trong kỳ rà soát này; phải tra trước khi dùng trong văn bản.
+
 ## Văn bản đang áp dụng
 
 | Lĩnh vực | Đang áp dụng | Thay cho (đã hết hiệu lực) |
@@ -46,7 +48,7 @@ Bảo hiểm công trình trong thời gian xây dựng bắt buộc với công
 | Đơn giá mới do khối lượng | Tăng/giảm trên 20%, đồng thời làm đổi trên 0,25% giá hợp đồng và 1% đơn giá; khi tăng, đơn giá mới áp dụng cho phần vượt 120% | Kiểm tra lại phạm vi | 24 |
 | Thời hạn thanh toán | Tối đa 14 ngày làm việc từ khi nhận đủ hồ sơ hợp lệ; vốn ODA, vay nước ngoài có quy định riêng | Nguồn tra cứu ghi thuộc khoản 4 (đầu tư công, PPP); vốn khác theo hợp đồng | 28 |
 | Nhà thầu được tạm dừng | Bên giao chậm trả quá 28 ngày kể từ hạn thanh toán | Đầu tư công, PPP | 26 |
-| Căn cứ chấm dứt | Ngừng việc hoặc chậm trả quá 56 ngày; báo trước 28 ngày | Đọc bản gốc | 27 |
+| Căn cứ chấm dứt | Bên nhận ngừng việc hoặc bên giao chậm trả tiền quá 56 ngày, **không phải chậm tiến độ 56 ngày**; báo trước 28 ngày | Đọc bản gốc | 27 |
 | Quyết toán hợp đồng | Tối đa 60 ngày sau khi hoàn thành; quy mô lớn, phức tạp 120 ngày | Kiểm tra lại phạm vi | 30 |
 | Phạt vi phạm | Tối đa 12% giá trị **phần hợp đồng bị vi phạm**; chỉ phạt khi hợp đồng có thỏa thuận. Vốn tư nhân: Luật Xây dựng không đặt trần | Đầu tư công, PPP | 86 Luật Xây dựng |
 | Thanh lý | Tối đa 45 ngày; quy mô lớn, phức tạp 90 ngày | Đầu tư công, PPP | 31 |
@@ -75,12 +77,24 @@ Bảo hiểm công trình trong thời gian xây dựng bắt buộc với công
 
 ## Lao động: khấu trừ, bồi thường, kỷ luật
 
+- Quyền từ chối việc nguy hiểm (*), Điều 6 Luật 84/2015/QH13: thấy rõ nguy cơ đe dọa tính mạng thì được từ chối, vẫn hưởng lương, không bị coi là vi phạm kỷ luật, phải báo ngay người quản lý.
+- Huấn luyện an toàn nhóm 3 (*), Nghị định 44/2016/NĐ-CP: ít nhất 24 giờ gồm cả kiểm tra. Có thẻ mà không chứng minh được lớp học thì chưa cho vào làm.
 - Cấm phạt tiền, cắt lương thay cho kỷ luật (Điều 127 Bộ luật Lao động). Khấu trừ lương chỉ để bồi thường thiệt hại tài sản, không quá 30% lương thực trả mỗi tháng (Điều 102).
 - Muốn đòi bồi thường (Điều 129) phải chứng minh thiệt hại, lỗi, trách nhiệm của đúng người, cho người lao động giải trình và theo trình tự. Hao hụt so định mức chưa phải thiệt hại do một người gây ra.
 
 ## Thuế GTGT
 
 Mức giảm từ 10% xuống 8% theo Nghị định 174/2025/NĐ-CP chỉ áp dụng đến **hết 31/12/2026** và không mặc nhiên cho mọi hạng mục. Từ 01/01/2027 trở lại 10% theo thông tin của Bộ Tài chính ngày 26/12/2026. Hồ sơ, hợp đồng, báo giá vắt qua mốc này: nêu rõ thuế suất và thời điểm xuất hóa đơn, hỏi kế toán.
+
+## Quy chuẩn quy hoạch, an toàn cháy
+
+- **QCVN 01:2026/BXD** (Thông tư 46/2026/TT-BXD), hiệu lực 01/01/2027, thay QCVN 01:2021/BXD. Hồ sơ trình từ 2027 kiểm theo bản mới và quy định chuyển tiếp.
+- Cụm công nghiệp, mức tối thiểu hay dùng (*): giao thông 10%, cây xanh 10%, khu kỹ thuật 1%; đối chiếu bản 2026.
+- An toàn cháy: QCVN 06:2022/BXD và Sửa đổi 1:2023; tra bản hợp nhất mới nhất.
+
+## Mua bán vật tư
+
+- Phạt trong hợp đồng mua bán theo Luật Thương mại (*): phải có thỏa thuận, tổng không quá 8% phần nghĩa vụ bị vi phạm. Không áp trần 12% của Luật Xây dựng.
 
 ## Ngày làm việc
 
@@ -97,6 +111,7 @@ Ngoài lễ, Tết theo Điều 112 Bộ luật Lao động, từ 2026 có thêm
 
 ## Đấu thầu: Nghị định 349/2026/NĐ-CP, hiệu lực 09/9/2026
 
+- Bảo đảm dự thầu có hiệu lực bằng hiệu lực hồ sơ dự thầu cộng 30 ngày (*). Trước giờ đóng thầu được sửa, thay thế, rút hồ sơ mà không mất bảo đảm; rút sau giờ đóng thầu khi hồ sơ còn hiệu lực thì mất bảo đảm (*).
 - Gói thầu đã phát hành hồ sơ mời thầu trước ngày hiệu lực tiếp tục theo quy định cũ.
 - Đề nghị làm rõ hồ sơ mời thầu: gửi trên Hệ thống tối thiểu 3 ngày làm việc trước ngày đóng thầu (trong nước), 5 ngày (quốc tế). Chủ đầu tư trả lời tối thiểu 2 ngày làm việc trước ngày đóng thầu.
 - Sửa đổi hồ sơ mời thầu phải cách ngày đóng thầu một thời gian tối thiểu, nếu không phải gia hạn. Mức cụ thể (10 ngày hay 3 ngày làm việc) thay đổi theo quy mô gói và bản sửa đổi: tra bản đang áp dụng.

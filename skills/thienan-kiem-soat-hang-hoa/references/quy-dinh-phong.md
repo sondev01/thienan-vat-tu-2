@@ -13,6 +13,7 @@ Trưởng phòng điền. Ô còn "(chưa có)" thì skill phải hỏi người
 | Thời gian giữ vật tư chờ kết quả thí nghiệm, nơi để | (chưa có) | |
 | Quy tắc đánh số phiếu nhập, phiếu xuất | (chưa có) | |
 | Biểu mẫu công ty đang dùng (tên, mã số) | (chưa có) | |
+| Dung sai quá mốc bảo dưỡng máy (giờ) | (chưa có) | |
 | Ranh giới với Phòng Vật tư số 1 (ai mua gì) | (chưa có) | |
 
 ## Bài học đã duyệt

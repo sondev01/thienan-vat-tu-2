@@ -12,7 +12,7 @@ description: Hỗ trợ quản lý thiết bị theo dõi điều động máy g
 ## Lịch điều động và hạn kiểm định
 
 ```bash
-python scripts/theo_doi_thiet_bi.py thiet_bi.csv --dieu-dong dieu_dong.csv --truoc 30 -o thiet_bi.xlsx
+python scripts/theo_doi_thiet_bi.py thiet_bi.csv --dieu-dong dieu_dong.csv --ngay 2027-01-05 --truoc 30 -o thiet_bi.xlsx
 ```
 
 | Tệp | Cột |
@@ -27,6 +27,10 @@ python scripts/theo_doi_thiet_bi.py thiet_bi.csv --dieu-dong dieu_dong.csv --tru
 ## Trước khi giao máy
 
 Giấy kiểm định, bảo hiểm nếu có, sổ bảo dưỡng, chứng chỉ và thẻ an toàn của người vận hành, tình trạng và ảnh lúc giao, số giờ máy, nhiên liệu. Hai bên ký biên bản.
+
+## Quá mốc bảo dưỡng
+
+Bảo dưỡng định kỳ khác kiểm định. Quá mốc giờ thì theo sách máy hoặc hỏi thợ, hãng. Chỉ làm nốt khi kiểm tra dầu, nước, rò rỉ, phanh, đèn báo đều bình thường, chốt giờ bảo dưỡng và ghi đúng giờ máy. Có dấu hiệu bất thường thì dừng.
 
 ## Hỏng máy
 

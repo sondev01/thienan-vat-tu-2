@@ -4,7 +4,9 @@
 python ke_hoach_vat_tu.py --khoi-luong kl.csv --dinh-muc dm.csv --kho kho.csv -o vat_tu.xlsx
 kl.csv : ma_cv, khoi_luong, ngay_can
 dm.csv : ma_cv, ma_vt, ten_vt, dvt, dinh_muc, hao_hut   (hao_hut %; để 0 nếu định mức đã gồm hao hụt)
-kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu           (ngay_giao = số ngày lịch từ đặt đến về; tùy chọn)
+kho.csv: ma_vt, ton, ngay_giao, dat_toi_thieu, boi_so   (tùy chọn; ngay_giao = số ngày lịch từ đặt đến về)
+dat_toi_thieu: mức đặt ít nhất mỗi lần. boi_so: quy cách bán nguyên cuộn, bao, cây, xe; lượng đặt làm tròn lên theo số này.
+--nghi tệp ngày nghỉ (mỗi dòng một ngày hoặc 2027-02-04..2027-02-12): hạn đặt rơi vào Chủ nhật, ngày nghỉ thì lùi về trước.
 """
 import argparse
 import datetime as dt
@@ -16,15 +18,33 @@ from xlsx_chung import (KL, NEN_CANH_BAO, LoiDuLieu, an_toan, chay, chu, doc_ban
                         so, tieu_de, trang_in)
 
 
-def phan_bo(nhu_cau, ton, toi_thieu):
+def luong_dat(thieu, toi_thieu, boi_so):
+    if thieu <= 1e-9:
+        return 0.0
+    x = max(thieu, toi_thieu)
+    return math.ceil(round(x / boi_so, 9)) * boi_so if boi_so > 0 else x
+
+
+def phan_bo(nhu_cau, ton, toi_thieu, boi_so=0.0):
     """nhu_cau: [(ngày, lượng)]. Dùng tồn kho trước, phần dư do đặt tối thiểu chuyển kỳ sau."""
     kq, con = [], ton
     for d, can in sorted(nhu_cau):
         dung = min(con, can)
         thieu = can - dung
-        dat = math.ceil(round(thieu / toi_thieu, 9)) * toi_thieu if thieu > 1e-9 and toi_thieu > 0 else max(thieu, 0)
+        dat = luong_dat(thieu, toi_thieu, boi_so)
         con = con - dung + dat - thieu
         kq.append((d, can, dung, dat, con))
+    return kq
+
+
+def doc_nghi(tep):
+    kq = set()
+    for dong in open(tep, encoding="utf-8-sig") if tep else []:
+        dong = dong.split("#")[0].strip()
+        if dong:
+            a, _, b = dong.partition("..")
+            x, y = ngay(a, "ngày nghỉ"), ngay(b or a, "ngày nghỉ")
+            kq |= {x + dt.timedelta(i) for i in range((y - x).days + 1)}
     return kq
 
 
@@ -33,10 +53,11 @@ def main():
     p.add_argument("--khoi-luong", required=True)
     p.add_argument("--dinh-muc", required=True)
     p.add_argument("--kho")
-    p.add_argument("--hom-nay", default=dt.date.today().isoformat())
+    p.add_argument("--hom-nay", "--ngay", default=dt.date.today().isoformat())
+    p.add_argument("--nghi", help="tệp ngày nghỉ lễ, Tết")
     p.add_argument("-o", "--ra", default="vat_tu.xlsx")
     a = p.parse_args()
-    hom_nay = ngay(a.hom_nay)
+    hom_nay, nghi = ngay(a.hom_nay), doc_nghi(a.nghi)
 
     dm = {}
     for d in doc_bang(a.dinh_muc, ["ma_cv", "ma_vt", "ten_vt", "dvt", "dinh_muc", "hao_hut"]):
@@ -45,7 +66,7 @@ def main():
     for d in doc_bang(a.kho, ["ma_vt"]) if a.kho else []:
         if chu(d, "ma_vt") in kho:
             raise LoiDuLieu(f"Vật tư {chu(d, 'ma_vt')} bị lặp trong tệp kho")
-        kho[chu(d, "ma_vt")] = (so(d, "ton", 0.0), so(d, "ngay_giao", -1.0), so(d, "dat_toi_thieu", 0.0))
+        kho[chu(d, "ma_vt")] = (so(d, "ton", 0.0), so(d, "ngay_giao", -1.0), so(d, "dat_toi_thieu", 0.0), so(d, "boi_so", 0.0))
 
     wb = Workbook()
     kh = wb.active
@@ -75,9 +96,11 @@ def main():
                  [12, 34, 8, 12, 14, 13, 14, 13, 14, 30])
     h = 4
     for vt in sorted(nhu_cau):
-        ton, giao, tt = kho.get(vt, (0.0, -1.0, 0.0))
-        for d, can, dung, dat, con in phan_bo(nhu_cau[vt].items(), ton, tt):
+        ton, giao, tt, bs = kho.get(vt, (0.0, -1.0, 0.0, 0.0))
+        for d, can, dung, dat, con in phan_bo(nhu_cau[vt].items(), ton, tt, bs):
             han = d - dt.timedelta(math.ceil(giao)) if giao >= 0 and dat > 0 else None
+            while han and (han.weekday() == 6 or han in nghi):
+                han -= dt.timedelta(1)
             ghi_chu = "Đã trễ hạn đặt" if han and han < hom_nay else "Chưa có thời gian giao hàng" if dat > 0 and giao < 0 else ""
             ghi_hang(kh, h, [an_toan(vt), an_toan(ten[vt][0]), ten[vt][1], d, can, dung, dat, con, han, ghi_chu],
                      {4: "dd/mm/yyyy", 9: "dd/mm/yyyy", 5: KL, 6: KL, 7: KL, 8: KL}, nen=NEN_CANH_BAO if ghi_chu else None)

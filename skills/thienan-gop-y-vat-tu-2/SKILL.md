@@ -9,7 +9,7 @@ Góp ý **không tự thay đổi skill**. Nói rõ điều này: trưởng phò
 
 ## Cách ghi
 
-1. Xem lại hội thoại, tìm chỗ người dùng sửa. Phân biệt lỗi thật của skill với yêu cầu riêng cho một lần này; yêu cầu riêng thì không cần ghi.
+1. Xem lại hội thoại, tìm chỗ người dùng sửa. Phân biệt lỗi thật của skill với yêu cầu riêng cho một lần này; yêu cầu riêng thì không cần ghi. Mở skill liên quan xem điều đó đã có chưa; có rồi mà làm không đúng thì ghi rõ là "đã có nhưng không theo".
 2. Bỏ thông tin nhạy cảm: tên người, số điện thoại, đơn giá, tên nhà cung cấp, số tài khoản. Thay bằng "nhà cung cấp A", "vật tư X".
 3. Đưa ra một dòng CSV theo đúng thứ tự cột, trong khối mã để người dùng sao chép:
 
