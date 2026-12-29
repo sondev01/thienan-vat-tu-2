@@ -1,0 +1,7 @@
+{
+  "name": "thienan-vat-tu-2",
+  "version": "0.1.0",
+  "description": "Skill cho 6 vị trí của Phòng Vật tư số 2: trưởng phòng, quản lý thiết bị, nhân viên vật tư, mua hàng cơ điện, kiểm soát hàng hóa, thủ kho công trình.",
+  "author": {"name": "Phòng Vật tư số 2"},
+  "keywords": ["vat-tu", "kho", "thiet-bi", "vietnam"]
+}

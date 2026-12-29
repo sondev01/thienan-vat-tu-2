@@ -1,0 +1,7 @@
+ngay,loai,ma_vt,ten_vt,dvt,so_luong,so_phieu,nguoi_nhan,hang_muc
+2027-01-04,nhap,XM,Xi măng (minh họa),bao,400,PN01,,
+2027-01-05,xuat,XM,Xi măng (minh họa),bao,150,PX01,Tổ nề 1,Xây tầng 2
+2027-01-08,hoan_kho,XM,Xi măng (minh họa),bao,10,PH01,,
+2027-01-06,xuat,TH10,Thép D10 (minh họa),kg,1800,PX02,Tổ sắt,Sàn tầng 3
+2027-01-07,nhap,TH10,Thép D10 (minh họa),kg,5000,PN02,,
+2027-01-09,xuat,TH10,Thép D10 (minh họa),kg,700,,Tổ sắt,

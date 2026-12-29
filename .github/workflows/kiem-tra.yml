@@ -1,0 +1,17 @@
+name: Kiem tra skill
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/dong_bo.py --kiem-tra
+      - run: python tools/kiem_tra.py
+      - run: python -m unittest discover tests
+      - run: python tools/tong_hop_gop_y.py

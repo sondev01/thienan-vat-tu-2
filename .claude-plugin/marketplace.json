@@ -1,0 +1,8 @@
+{
+  "name": "thienan-vat-tu-2",
+  "owner": {"name": "Phòng Vật tư số 2"},
+  "metadata": {"description": "Skill nghiệp vụ của Phòng Vật tư số 2"},
+  "plugins": [
+    {"name": "thienan-vat-tu-2", "source": "./", "description": "6 skill theo vị trí và 1 skill ghi góp ý"}
+  ]
+}
