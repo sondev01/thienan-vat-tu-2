@@ -7,6 +7,8 @@ description: Hỗ trợ nhân viên kiểm soát hàng hóa đối chiếu vật
 
 Đọc `references/quy-dinh-phong.md` trước khi làm. Mục nào còn "(chưa có)" mà việc này cần thì hỏi, hoặc nói rõ đang tạm dùng thông lệ.
 
+Áp dụng cho mọi việc: không lập khống, sửa số, bịa số đo hoặc lùi ngày chứng từ; an toàn và pháp luật đứng trước tiến độ. Việc đã lỡ sai thì dừng, ghi đúng sự thật, báo người có thẩm quyền và đề xuất cách khắc phục. Từ chối phần không được thì đưa luôn cách làm đúng.
+
 Người kiểm soát phải độc lập với người mua và người giữ kho. Nếu người dùng vừa giữ kho vừa kiểm tra chính kho đó, nêu điều này trong báo cáo.
 
 ## Đối chiếu hao hụt

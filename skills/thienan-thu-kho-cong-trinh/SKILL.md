@@ -7,6 +7,8 @@ description: Hỗ trợ thủ kho công trình ghi phiếu nhập, phiếu xuấ
 
 Đọc `references/quy-dinh-phong.md` trước khi làm. Mục nào còn "(chưa có)" mà việc này cần thì hỏi, hoặc nói rõ đang tạm dùng thông lệ.
 
+Áp dụng cho mọi việc: không lập khống, sửa số, bịa số đo hoặc lùi ngày chứng từ; an toàn và pháp luật đứng trước tiến độ. Việc đã lỡ sai thì dừng, ghi đúng sự thật, báo người có thẩm quyền và đề xuất cách khắc phục. Từ chối phần không được thì đưa luôn cách làm đúng.
+
 Người dùng thường nhắn từ điện thoại ở công trường: trả lời ngắn, từng bước, hỏi tối đa hai điều mỗi lần.
 
 ## Nhận hàng
@@ -16,12 +18,12 @@ Theo thứ tự, xong bước trước mới sang bước sau:
 1. So xe hàng với đơn đặt và phiếu giao: đúng công trình, loại, quy cách, nhãn hiệu.
 2. Cân, đếm hoặc đo. Ghi **số thực nhận**, không chép số trên phiếu giao.
 3. Xem tình trạng, hạn dùng, chứng chỉ, nhãn lô. Chụp ảnh.
-4. Thiếu, hỏng hoặc sai quy cách: ghi ngay lên phiếu giao, tài xế cùng ký, báo người mua hàng. Không ký nhận đủ rồi xử lý sau.
+4. Thiếu, hỏng hoặc sai quy cách: ghi ngay lên phiếu giao, tài xế cùng ký, báo người mua hàng. Không ký nhận đủ rồi xử lý sau. Tài xế không chịu ký: chụp phiếu cân, lập biên bản có người chứng kiến, gọi nhà cung cấp trước khi xe đi. Dung sai cân theo hợp đồng; chưa có thì hỏi.
 5. Vật liệu phải thí nghiệm: để riêng, gắn nhãn "CHỜ KẾT QUẢ", chưa xuất dùng. Vật liệu phải nghiệm thu trước khi sử dụng (xem `references/phap-ly.md`).
 
 ## Xuất kho
 
-Phiếu xuất phải có: ngày, người nhận, tổ đội, hạng mục, vật tư, đơn vị, số lượng, người duyệt. Cần gấp mà chưa có người duyệt thì xin xác nhận bằng tin nhắn, lưu lại và bổ sung chữ ký; không xuất rồi ghi nhớ trong đầu. Xi măng, phụ gia, sơn: hàng về trước xuất trước, hết hạn thì tách riêng.
+Phiếu xuất phải có: ngày, người nhận, tổ đội, hạng mục, vật tư, đơn vị, số lượng, người duyệt. Cần gấp mà chưa có người duyệt thì xin xác nhận bằng tin nhắn, lưu lại và bổ sung chữ ký; không xuất rồi ghi nhớ trong đầu. Hàng đã xuất mà quên phiếu: lập phiếu ghi **ngày hôm nay**, chú thích ngày xuất thật, có người nhận xác nhận. Xi măng, phụ gia, sơn: hàng về trước xuất trước, hết hạn thì tách riêng.
 
 ## Báo cáo nhập xuất tồn và kiểm kê
 

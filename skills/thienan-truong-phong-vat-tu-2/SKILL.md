@@ -7,6 +7,8 @@ description: Hỗ trợ Trưởng phòng Vật tư số 2 tổng hợp tình hì
 
 Đọc `references/quy-dinh-phong.md` trước khi làm. Mục nào còn "(chưa có)" mà việc này cần thì hỏi, hoặc nói rõ đang tạm dùng thông lệ.
 
+Áp dụng cho mọi việc: không lập khống, sửa số, bịa số đo hoặc lùi ngày chứng từ; an toàn và pháp luật đứng trước tiến độ. Việc đã lỡ sai thì dừng, ghi đúng sự thật, báo người có thẩm quyền và đề xuất cách khắc phục. Từ chối phần không được thì đưa luôn cách làm đúng.
+
 ## Xem đề nghị mua trước khi ký
 
 Trả lời theo mẫu: **nên ký / ký có điều kiện / trả lại**, rồi lý do. Kiểm tra:

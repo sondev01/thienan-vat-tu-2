@@ -22,11 +22,13 @@ ngay,skill,vi_tri,ma_van_de,skill_da_lam,nen_lam,ly_do,muc_do,trang_thai,nguoi_d
 | skill | Tên skill đã dùng |
 | vi_tri | Chức danh, không ghi tên người |
 | ma_van_de | 2–4 từ không dấu, nối bằng gạch, cùng vấn đề thì cùng mã, ví dụ `don-vi-thep` |
-| skill_da_lam, nen_lam, ly_do | Mỗi ô một câu; có dấu phẩy thì đặt trong ngoặc kép |
+| skill_da_lam, nen_lam, ly_do | Mỗi ô một câu, luôn đặt trong ngoặc kép |
 | muc_do | `cao` (sai số, sai quy định, mất an toàn), `vua`, `thap` (cách trình bày) |
 | trang_thai | `moi` |
 | nguoi_duyet | Để trống |
 
 4. Hỏi người dùng đã đúng ý chưa, rồi nhắc gửi dòng này cho người giữ sổ góp ý của phòng. Bạn không tự gửi được.
+
+Người dùng chỉ nói chung chung ("làm theo mẫu của phòng") mà chưa có mẫu hoặc chưa rõ skill nào sai: hỏi mẫu nào, dùng cho việc gì, xin tệp mẫu. Có mẫu thì dùng ngay cho lần này; dòng góp ý ghi `ma_van_de` là `bieu-mau`, và đề nghị người phụ trách đưa mẫu vào mục "Biểu mẫu công ty đang dùng" trong `quy-dinh-phong.md`. Vẫn đưa **ngay** dòng CSV nháp, cột chưa biết ghi `[cần bổ sung]`; không điền đại, không hẹn đưa sau.
 
 Góp ý trái pháp luật, bỏ bước kiểm soát hoặc bỏ yêu cầu an toàn: vẫn ghi nếu người dùng muốn, nhưng ghi rõ lo ngại vào `ly_do` và nói với họ.

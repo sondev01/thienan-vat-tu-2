@@ -9,7 +9,7 @@ GOC = Path(__file__).resolve().parent.parent
 def cap_tep():
     for sk in sorted(p.parent for p in GOC.glob("skills/*/SKILL.md")):
         for f in ("phap-ly.md", "quy-dinh-phong.md"):
-            if f in (sk / "SKILL.md").read_text(encoding="utf-8"):
+            if sk.name.split('-')[1] != 'gop' and f in (sk / "SKILL.md").read_text(encoding="utf-8"):
                 yield GOC / "shared" / f, sk / "references" / f
         if (sk / "scripts").is_dir():
             yield GOC / "shared/xlsx_chung.py", sk / "scripts/xlsx_chung.py"

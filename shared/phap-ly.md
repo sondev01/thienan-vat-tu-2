@@ -27,7 +27,7 @@ Vốn tư nhân: phần lớn mức trong bảng hợp đồng dưới đây **k
 
 ## Khởi công: Điều 48 Luật Xây dựng, Điều 12 Nghị định 207/2026/NĐ-CP
 
-Phải đủ, không cho nợ: mặt bằng (toàn bộ hoặc từng phần); giấy phép xây dựng nếu thuộc diện (Điều 43); thiết kế bản vẽ thi công của **phần công trình khởi công** đã duyệt; hợp đồng với nhà thầu; thông báo khởi công gửi cơ quan quản lý xây dựng địa phương theo mẫu Phụ lục V. Công trình khẩn cấp và nhà ở riêng lẻ của hộ gia đình có điều kiện riêng. Khởi công khi chưa đủ điều kiện là hành vi bị cấm.
+Phải đủ, không cho nợ: mặt bằng (toàn bộ hoặc từng phần); giấy phép xây dựng nếu thuộc diện (Điều 43); thiết kế bản vẽ thi công của **phần công trình khởi công** đã duyệt; hợp đồng với nhà thầu; thông báo khởi công gửi cơ quan quản lý xây dựng địa phương theo mẫu Phụ lục V. Công trình khẩn cấp và nhà ở riêng lẻ của hộ gia đình có điều kiện riêng. Khởi công khi chưa đủ điều kiện là hành vi bị cấm (Điều 15 Luật Xây dựng 135/2025/QH15, theo nguồn thứ cấp; hai điều nêu ở tiêu đề chỉ quy định điều kiện khởi công).
 
 Bảo hiểm công trình trong thời gian xây dựng bắt buộc với công trình ảnh hưởng lớn đến an toàn cộng đồng, nguy cơ tác động xấu đến môi trường ở mức cao, hoặc quy mô lớn, kỹ thuật phức tạp (Nghị định 67/2023/NĐ-CP, sửa bởi 220/2026/NĐ-CP). Chủ đầu tư mua hoặc giao nhà thầu mua. Công trình khác không bắt buộc nhưng nên có, nhất là khi đào sát nhà dân.
 
