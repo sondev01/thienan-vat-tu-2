@@ -1,6 +1,6 @@
 ---
 name: thienan-gop-y-vat-tu-2
-description: Ghi góp ý của nhân viên Phòng Vật tư số 2 để cải thiện các skill của phòng, biến chỗ người dùng vừa sửa thành một dòng góp ý chuẩn, không chứa thông tin nhạy cảm. Dùng khi người dùng nói ghi góp ý, câu trả lời sai rồi, phòng mình không làm như vậy, lần sau nhớ làm thế này, hoặc đồng ý ghi góp ý sau khi sửa kết quả.
+description: Ghi góp ý của nhân viên Phòng Vật tư số 2 để cải thiện các skill của phòng, biến chỗ người dùng vừa sửa thành một dòng góp ý chuẩn, không chứa thông tin nhạy cảm. Dùng khi người dùng nói ghi góp ý, câu trả lời sai rồi, phòng mình không làm như vậy, lần sau nhớ làm thế này, làm theo mẫu của tôi, hoặc đồng ý ghi góp ý sau khi sửa kết quả.
 ---
 
 # Ghi góp ý cho skill của phòng
