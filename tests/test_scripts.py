@@ -115,5 +115,17 @@ class GopY(unittest.TestCase):
         self.assertIn(",".join(self.COT), (GOC / "skills/thienan-gop-y-vat-tu-2/SKILL.md").read_text(encoding="utf-8"))
 
 
+class DocSo(unittest.TestCase):
+    def test_doc_so(self):
+        s = importlib.util.spec_from_file_location("xc", GOC / "shared/xlsx_chung.py")
+        m = importlib.util.module_from_spec(s)
+        s.loader.exec_module(m)
+        for v, dung in (("1.500.000.000", 1.5e9), ("1,500,000", 1.5e6), ("1.234,5", 1234.5), ("1234.5", 1234.5), ("-2.000.000", -2e6)):
+            self.assertEqual(m.so({"so_tien": v}, "so_tien", am=True), dung)
+        for v in ("17.600", "17,600", "12,5", "abc"):
+            with self.assertRaises(m.LoiDuLieu):
+                m.so({"so_tien": v}, "so_tien")
+
+
 if __name__ == "__main__":
     unittest.main()

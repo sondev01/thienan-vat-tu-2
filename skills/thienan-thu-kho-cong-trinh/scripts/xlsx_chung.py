@@ -86,12 +86,14 @@ COT_TIEN = {"vl", "nc", "m", "don_gia", "gia_tri", "thu_hoi", "chi_phi_khac",
             "gia_hd", "gia_von_kh", "chi_phi_tt", "uoc_con_lai", "nghiem_thu", "da_thu", "so_tien",
             "kh_nam", "kh_luy_ke", "tt_luy_ke", "uoc_ca_nam", "thu", "chi",
             "gia_de_nghi", "gia_duyet", "chi_phi", "tac_dong_thap", "tac_dong_kha_di", "tac_dong_cao",
-            "thanh_tien", "dieu_chinh", "gia_von"}
+            "thanh_tien", "dieu_chinh", "gia_von",
+            "luong_thang", "phu_cap_chiu_thue", "phu_cap_mien_thue", "luong_dong_bh", "khau_tru_khac"}
 SO_CAN_XEM = []
 
 
 def so(d, cot, mac_dinh=None, am=False):
-    """Đọc số dạng 1234.5. Từ chối '1.234,5' và '1,234' vì không đoán chắc được.
+    """Đọc số dạng 1234.5; kiểu có dấu phân cách rõ nghĩa ('1.500.000', '1,500,000', '1.234,5') cũng đọc được.
+    Từ chối '1,234' và '12,5' vì không đoán chắc được.
 
     '1.234' cũng mơ hồ: ở cột tiền thì từ chối, ở cột khối lượng thì hiểu là số lẻ và nhắc kiểm tra.
     """
@@ -104,13 +106,17 @@ def so(d, cot, mac_dinh=None, am=False):
         x = float(v)
     else:
         s = str(v).strip()
+        if re.fullmatch(r"-?[1-9]\d{0,2}((\.\d{3}){2,}(,\d+)?|\.\d{3},\d+)", s):
+            s = s.replace(".", "").replace(",", ".")
+        elif re.fullmatch(r"-?[1-9]\d{0,2}((,\d{3}){2,}(\.\d+)?|,\d{3}\.\d+)", s):
+            s = s.replace(",", "")
         mo_ho = re.fullmatch(r"-?[1-9]\d{0,2}\.\d{3}", s)
         if mo_ho and cot not in COT_TIEN:
             SO_CAN_XEM.append(f"dòng {d.get('_hang')} {cot}={s}")
         if not re.fullmatch(r"-?\d+(\.\d+)?", s) or (mo_ho and cot in COT_TIEN):
             raise LoiDuLieu(
                 f"Dòng {d.get('_hang')}: cột {cot} = '{s}' không rõ là số nào. "
-                "Viết 1234 nếu là hàng nghìn; viết 1.2340 (4 số lẻ) nếu là phần thập phân; không dùng dấu phân cách nghìn."
+                "Hàng nghìn: viết liền, ví dụ 17600. Phần lẻ: dùng dấu chấm, ví dụ 12.5; đúng ba số lẻ thì thêm số 0, ví dụ 1.2340."
             )
         x = float(s)
     if x < 0 and not am:
